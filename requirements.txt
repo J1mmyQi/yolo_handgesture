@@ -1,0 +1,32 @@
+# YOLOv5 手势识别系统 - Python 3.12 兼容版本
+# 使用方法: pip install -r requirements.txt
+
+# 基础依赖
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+numpy>=1.24.0
+opencv-python>=4.8.0
+pillow>=10.0.0
+
+# GUI界面
+PyQt5>=5.15.0
+
+# YOLOv8相关
+ultralytics>=8.3.0
+PyYAML>=6.0
+requests>=2.31.0
+tqdm>=4.65.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+pandas>=2.0.0
+scipy>=1.10.0
+
+# 系统工具
+psutil>=5.9.0
+gitpython>=3.1.0
+
+# 可选依赖（取消注释以启用）
+# tensorboard>=2.13.0
+# clearml>=1.12.0
+# wandb>=0.15.0 
